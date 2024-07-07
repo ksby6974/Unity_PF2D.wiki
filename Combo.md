@@ -37,12 +37,16 @@
 5fs - 5hs - 236k - 6RCC - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 # 2S
+2s - 2hs - 236p - 6RCC - 2s - 214kp - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+
 2s - 2hs - 214pp - 6RCC - 214p - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 # 5HS
+(필드) 5hs CH (sideswitch) - 214p - 2hs - 214pp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+
 (필드) 5hs CH (close) - 66 - 5cs - 5D - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
-(필드) 5hs CH (far) - 214p
+(필드) 5hs CH (far) - 214p - 2s - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 (구석) 5hs CH - 214p - 5cs - 5D - 2s - 2hs - 214pp - 5cs - 5fs - 5hs - 236k
 
@@ -101,11 +105,30 @@
 
 214phs CH - delay 2s - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
+# 446s
+446s CH - 5k - 2d
+
+446s N or CH - 6RC - 2s - 214kp - 5cs - 2hs - 214pp - 5cs - 5fs - 5hs - 236k
+
+446s UV - 5fs - 5cs - 6hs - 214pp
+
 # 63214hs
 (필드) 63214hs - 2RC - 2s - 5k - 214pp - 5cs - 2s - 2hs - 214pp
 
-(필드)
+(필드) 63214hs - 6RC - 5h - 5cs - dc214pp - 2s - 2hs - 214kp
 
 (구석) 63214hs - 2RC - 2s - 236k - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 # 632146s
+(자신구석)632146s
+
+(자신구석)632146s CH
+
+(필드 앞)632146s
+
+(필드 앞)632146s CH
+
+(필드 뒤)632146s
+
+(필드 뒤)632146s CH
+
