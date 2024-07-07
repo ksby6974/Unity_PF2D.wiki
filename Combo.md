@@ -5,6 +5,8 @@
 
 (구석)2p - 2p - 236p - 6RCc - 5cs - 5fs - 5cs - 6hs - 214pp
 
+(무관)2p CH - 2k - 2d - 236p - 6RC - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
+
 # 5K
 5k - 2d - 236p - 6RCC - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
@@ -14,6 +16,8 @@
 2k - 2d - 236p - 6RCC - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
 
 2k - 2d - 236k - 6RC - 214k - 5cs - 2s - 214kp - 5cs - 5fs - 5hs - 236k
+
+(무관)2k CH - 2k - 2d - 236p - 6RC - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
 # 6K
 6k - 2k - 2d - 236p - 6RCC - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
@@ -32,6 +36,8 @@
 5cs - 5d - 2RCC - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
 
 5cs - 6hs - 214pp - 6RCC - 214p - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+
+5cs CH - 5D - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
 
 # 5fS
 5fs - 5hs - 236k - 6RCC - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
@@ -53,14 +59,20 @@
 # 2HS
 2hs - 214pp - 6RCC - 214p - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
+2hs CH - 214p - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
+
 # 6HS
 6hs - 236k - 
+
+6hs CH - 66 - 5cs - 9jk - 6js1hit - jhs - 5cs - 6hs - 214pp
+
+(구석)6hs CH - 66 - 5cs - 5D - 5cs - 2s - 2hs - 214kp
 
 # 5d
 5d - 6RCC - 2k - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
 # 2d
-2d - 236p - 6RCC - 2s - 214kp - 5cs - 2s - 2hs - 214pp
+2d Normal - 236p - 6RCC - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
 # 6d
 6d1hit - 6RCC - 5D - 2s - 214kp - 5cs - 2s - 2hs - 214pp
@@ -69,6 +81,9 @@
 `236d - 214ps - 6RCC - 5cs - 2hs - 214pp - 5cs - 5fs - 5hs - 236k`
 
 `236d - 214pk - 6RCC - 5cs - 9Js1hit - Jhs - Jd - 5k - 236k`
+
+#JHS
+jhs - 5cs - 6hs - 214pp - 6RC - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 # 236p 
 236p - 6RC - 2hs
