@@ -32,6 +32,11 @@
 2s - 2hs - 214pp - 6RCC - 214p - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 # 5HS
+(필드) 5hs CH (close) - 66 - 5cs - 5D - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
+
+(필드) 5hs CH (far) - 214p
+
+(구석) 5hs CH - 214p - 5cs - 5D - 2s - 2hs - 214pp - 5cs - 5fs - 5hs - 236k
 
 # 2HS
 2hs - 214pp - 6RCC - 214p - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
@@ -45,6 +50,9 @@
 # 2d
 2d - 236p - 6RCC - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
+# 6d
+6d1hit - 6RCC - 5D - 2s - 214kp - 5cs - 2s - 2hs - 214pp
+
 # 236D
 `236d - 214ps - 6RCC - 5cs - 2hs - 214pp - 5cs - 5fs - 5hs - 236k`
 
@@ -54,6 +62,7 @@
 236p - 6RC - 2hs
 
 236p CH - 5p - 6hs - 214pp
+(예외 : 메이, 잭오, 테스타, 브리짓, 신)
 
 # 236k
 236k - 6RC - 66 - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
@@ -67,14 +76,28 @@
 # 214~p
 214pp - 5cs - 9jk - 66js1hit - jhs - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
+214pp CH - 6RC - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
+
 # 214~k
+(필드)214pk CH - 5cs - 9jk - 6Js3hit - jd - 5k - 236k
+
 (구석) 214pk - 5cs - 9js1hit - jhs - 5cs - 2s - 2hs - 214pp - 5cs - 5fs - 5hs - 236k 
 
 # 214~s
+(필드)214ps CH (close) - 5cs(66) - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+
 (구석) 214ps - 5cs - 9js3hit - jd - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
-
-
 
 # 214~hs
 214phs - 6RC - 5cs - 2s - 214kp - 
 
+214phs CH - delay 2s - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+
+# 63214hs
+(필드) 63214hs - 2RC - 2s - 5k - 214pp - 5cs - 2s - 2hs - 214pp
+
+(필드)
+
+(구석) 63214hs - 2RC - 2s - 236k - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+
+# 632146s
