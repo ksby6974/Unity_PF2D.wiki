@@ -31,6 +31,8 @@
 
 5cs - 5d - 2RCC - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
 
+5cs - 6hs - 214pp - 6RCC - 214p - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+
 # 5fS
 5fs - 5hs - 236k - 6RCC - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
