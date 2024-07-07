@@ -1,12 +1,18 @@
 # 2P
-2p - 2p - 236p - 6RC - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
+(자신구석) 2p - 2p - 236p - 6RC - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
+
+(필드)2p - 2p - 236p - 6RC - 5D - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
+
+(구석)2p - 2p - 236p - 6RCc - 5cs - 5fs - 5cs - 6hs - 214pp
 
 # 5K
-`5k - 2d - 236p - 6RCC - 2s - 214kp - 5cs - 2s - 2hs - 214pp`
+5k - 2d - 236p - 6RCC - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
-`5k - 2d - 236k - 6RCC - 5cs - 214pp - 5cs - 5fs - 5hs - 236k`
+5k - 2d - 236k - 2s - delay 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 # 2K
+2k - 2d - 236p - 6RCC - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
+
 2k - 2d - 236k - 6RC - 214k - 5cs - 2s - 214kp - 5cs - 5fs - 5hs - 236k
 
 # 6K
