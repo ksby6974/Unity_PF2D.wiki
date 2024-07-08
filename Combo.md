@@ -65,6 +65,8 @@
 # 2HS
 2hs - 214pp - 6RCC - 214p - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
+2hs - 236d - 5cs - 214pp - 2s - 2hs - 214kp
+
 2hs CH - 214p - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
 # 6HS
