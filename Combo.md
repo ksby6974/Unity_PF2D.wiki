@@ -1,3 +1,7 @@
+# 5P
+5p(air) - 5k - 6hs - 214pp - 6RC - 5D - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
+
+
 # 2P
 (자신구석) 2p - 2p - 236p - 6RC - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
 
@@ -7,12 +11,19 @@
 
 (무관)2p CH - 2k - 2d - 236p - 6RC - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
+# 6P
+(필드)6p - 6RCC - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+
+
+
 # 5K
 (필드)5k - 2d - 236p - 6RCC - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
 5k - 2d - 236k - 6RCC - 2s - delay 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 5k - 6BCC - 2d - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
+
+5k UV - 6BCC - 2d - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
 # 2K
 2k - 2d - 236p - 6RCC - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
@@ -47,6 +58,8 @@
 
 # 5fS
 5fs - 5hs - 236k - 6RCC - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+
+5fc - 5cs - 2hs - 236d - 2s - 214kp - 5cs - 2s - 2hs - 214pp 
 
 # 2S
 2s - 2hs - 236p - 6RCC - 2s - 214kp - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
@@ -98,7 +111,7 @@
 
 (구석)236d - 214ps - 6RCC - 5cs - 2hs - 214pp - 5cs - 5fs - 5hs - 236k
 
-#JHS
+# JHS
 jhs - 5cs - 6hs - 214pp - 6RC - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 # 236p 
@@ -122,14 +135,20 @@ jhs - 5cs - 6hs - 214pp - 6RC - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 214pp CH - 6RC - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
 
 # 214~k
+(필드)214pk - 6RCC - 5cs - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
+
+(필드)214pk - 6RCC - 5cs - 9jk - 66jk - jd - 2s - 2hs - 214kp
+
 (필드)214pk CH - 5cs - 9jk - 6Js3hit - jd - 5k - 236k
 
-(구석) 214pk - 5cs - 9js1hit - jhs - 5cs - 2s - 2hs - 214pp - 5cs - 5fs - 5hs - 236k 
+(구석)214pk - 5cs - 9js1hit - jhs - 5cs - 2s - 2hs - 214pp - 5cs - 5fs - 5hs - 236k 
 
 # 214~s
+(필드)214ps - 6RCC - 5cs - 6hs - 214pp
+
 (필드)214ps CH (close) - 5cs(66) - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
-(구석) 214ps - 5cs - 9js3hit - jd - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+(구석)214ps - 5cs - 9js3hit - jd - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 # 214~hs
 214phs - 6RC - 5cs - 2s - 214kp - 
