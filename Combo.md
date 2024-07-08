@@ -83,7 +83,7 @@
 2hs CH - 214p - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
 # 6HS
-6hs - 214pp - 
+6hs - 214pp - 6RCC - 214p - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 6hs CH - 236p - 5cs - 6hs - 214pp
 
@@ -123,14 +123,18 @@ jhs - 5cs - 6hs - 214pp - 6RC - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 # 236k
 236k - 6RC - 66 - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
-(필드)236k CH - 5k - 236k
+(필드)236k CH - 5k - 236k - 8RCC - js3hit - jd - 5cs - 5fs - 5hs - 236k
 
-(필드)236k CH - 5k - 236d
+(필드)236k CH - 5k - 632146k
+
+(필드)236k CH - 5k - 236d - 5k - 214pp
 
 (구석)236k CH - 5cs - 9js2hit - jhs - 2k - 5cs - 2s - 2hs - 214kp
 
 # 214~p
-214pp - 5cs - 9jk - 66js1hit - jhs - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+214pp - 6RC - 2s - 214kp - 5cs - 2s - 2hs - 214pp
+
+214pp - 6RCC - 214p - 5cs - 9jk - 66js1hit - jhs - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 214pp CH - 6RC - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
 
@@ -139,16 +143,20 @@ jhs - 5cs - 6hs - 214pp - 6RC - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 (필드)214pk - 6RCC - 5cs - 9jk - 66jk - jd - 2s - 2hs - 214kp
 
+(구석)214pk - 6RCC - 5cs - 9js1hit - jhs - 5cs - 2s - 2hs - 214pp - 5cs - 5fs - 5hs - 236k 
+
 (필드)214pk CH - 5cs - 9jk - 6Js3hit - jd - 5k - 236k
 
-(구석)214pk - 5cs - 9js1hit - jhs - 5cs - 2s - 2hs - 214pp - 5cs - 5fs - 5hs - 236k 
+(필드)214pk CH - 5cs - 9jk - 6jk - jd - 5cs - 2s - 2hs - 214kp
 
 # 214~s
 (필드)214ps - 6RCC - 5cs - 6hs - 214pp
 
+(구석)214ps - 6RCC - 5cs - 9js3hit - jd - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+
 (필드)214ps CH (close) - 5cs(66) - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
-(구석)214ps - 5cs - 9js3hit - jd - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+(구석)214ps CH (close) - 669js2hit - jhs - 2k - 5cs - 2s - 2hs - 214pp - 5cs - 5fs - 5hs - 236k
 
 # 214~hs
 214phs - 6RC - 5cs - 2s - 214kp - 
