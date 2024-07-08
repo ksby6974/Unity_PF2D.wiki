@@ -115,7 +115,7 @@
 jhs - 5cs - 6hs - 214pp - 6RC - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 # 236p 
-236p - 6RC - 2hs
+236p - 6RC - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 236p CH - 5p - 6hs - 214pp
 (예외 : 메이, 잭오, 테스타, 브리짓, 신)
@@ -159,7 +159,7 @@ jhs - 5cs - 6hs - 214pp - 6RC - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 (구석)214ps CH (close) - 669js2hit - jhs - 2k - 5cs - 2s - 2hs - 214pp - 5cs - 5fs - 5hs - 236k
 
 # 214~hs
-214phs - 6RC - 5cs - 2s - 214kp - 
+214phs - 6RC - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
 214phs CH - delay 2s - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
