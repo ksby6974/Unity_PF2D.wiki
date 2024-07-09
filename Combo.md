@@ -23,6 +23,8 @@
 
 5k - 2d - 236k - 6RCC - 2s - delay 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
+5k - 236k - 6RC - 66 - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+
 5k - 6BCC - 2d - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
 5k UV - 6BCC - 2d - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
