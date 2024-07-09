@@ -118,10 +118,16 @@
 jhs - 5cs - 6hs - 214pp - 6RC - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 # 236p 
-236p - 6RC - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+(필드)236p - 6RC - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+
+(필드)236p CH - 6RC - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 236p CH - 5p - 6hs - 214pp
 (예외 : 메이, 잭오, 테스타, 브리짓, 신)
+
+(구석)236p - 6RC - 2s - 214kp - 5cs - 2hs - 214pp - 5cs - 5fs - 5hs - 236k
+
+(구석)236p CH - 6RC - 2s - 214kp - 5cs - 2hs - 214pp - 5cs - 5fs - 5hs - 236k
 
 # 236k
 236k - 6RC - 66 - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
