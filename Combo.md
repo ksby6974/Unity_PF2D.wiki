@@ -15,7 +15,6 @@
 (필드)6p - 6RCC - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 
-
 # 5K
 (필드)5k - 2d - 236p - 6RCC - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
@@ -99,6 +98,10 @@
 # 2d
 2d Normal - 236p - 6RCC - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
+2d CH (close) - 5cs - 5D - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
+
+2d CH (far) - 2s - 214kp - 5cs - 2s - 2hs - 214pp
+
 # 6d
 6d1hit - 6RCC - 5D - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
@@ -161,7 +164,13 @@ jhs - 5cs - 6hs - 214pp - 6RC - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 # 214~hs
 214phs - 6RC - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
-214phs CH - delay 2s - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+(무관)214phs CH - delay 2s - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+
+(필드)214phs CH(정) - 5cs - 66 - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+
+(필드)214phs CH(역) - 5cs - 5D - 5k - 214pp - 5cs - 2s - 2hs - 214pp
+
+(구석)214phs CH - 2hs - 236k - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
 # 446s
 446s CH - 5k - 2d
@@ -178,15 +187,15 @@ jhs - 5cs - 6hs - 214pp - 6RC - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 (구석) 63214hs - 2RC - 2s - 236k - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 # 632146s
-(자신구석)632146s
+(자신구석)632146s - 4RC - 236k - 5cs - 5D - 5cs - 2s - 2hs - 214pp
 
-(자신구석)632146s CH
+(자신구석)632146s CH - 4RC - 214p - 5cs - 5D - 5cs - 2s - 2hs - 214pp
 
-(필드 앞)632146s
+(필드 앞)632146s - 2RC - 966jhs - 5cs - 214pp
 
-(필드 앞)632146s CH
+(필드 앞)632146s CH - 2RC - 6K hold - 5cs - 214kpp  - 5cs - 2s - 2hs - 214pp
 
-(필드 뒤)632146s
+(필드 뒤)632146s - 2RC - 966jhs - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
 
-(필드 뒤)632146s CH
+(필드 뒤)632146s CH - 2RC - 6K hold - 5cs - 214kpp  - 5cs - 2s - 2hs - 214pp
 
