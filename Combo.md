@@ -14,6 +14,7 @@
 # 6P
 (필드)6p - 6RCC - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
+(필드)6p - 6RCC - 5sc - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
 # 5K
 (필드)5k - 2d - 236p - 6RCC - 2s - 214kp - 5cs - 2s - 2hs - 214pp
