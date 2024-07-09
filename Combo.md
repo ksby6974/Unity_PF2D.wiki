@@ -205,3 +205,13 @@ jhs - 5cs - 6hs - 214pp - 6RC - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 (필드 뒤)632146s CH - 2RC - 6K hold - 5cs - 214kpp  - 5cs - 2s - 2hs - 214pp
 
+# Special Funish
+
+레오 5cs - 5D - 2s - 214kp - 5cs - 5fs - 5hs - 236k
+
+이노
+
+(필드) 5cs - 6hs - 5cs - 2s - 21kkp - 5cs - 5fs - 5hs - 236k
+
+(구석) 5cs - 6hs - 5cs - 2hs - 21kpp - 5cs - 5fs - 5hs - 236k
+
