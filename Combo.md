@@ -60,6 +60,8 @@
 
 5cs UV - 6hs - 5cs - 5fs - 5hs - 236k
 
+(Burst Punish) 5cs - 214pp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+
 # 5fS
 5fs - 5hs - 236k - 6RCC - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
