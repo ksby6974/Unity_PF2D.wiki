@@ -107,6 +107,8 @@
 
 2d CH (far) - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
+brcc 2d CH - 5cs - 2d - 2s - 214kp - 5cs - 2s - 2hs - 214pp
+
 # 6d
 6d1hit - 6RCC - 5D - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
