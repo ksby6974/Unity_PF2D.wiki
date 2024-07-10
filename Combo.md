@@ -186,7 +186,9 @@ jhs - 5cs - 6hs - 214pp - 6RC - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 (구석)214phs CH - 2hs - 236k - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
 # 446s
-446s CH - 5k - 2d
+(필드) 446s CH - 5k - 2d - 6RCC - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
+
+(구석) 446s CH - 5k - 2d - 6RCC - 5cs - 236k - 5cs - 2s - 2hs - 214kp
 
 446s N or CH - 6RC - 2s - 214kp - 5cs - 2hs - 214pp - 5cs - 5fs - 5hs - 236k
 
