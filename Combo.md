@@ -75,9 +75,11 @@
 (Ino 구석)5cs UV - 6hs - 5cs - 5D - 5cs - 2s - 2hs - 214pp
 
 # 5fS
-5fs - 5hs - 236k - 6RCC - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+(무관)5fc - 2hs - 236p - 2s - 214kp - 5cs - 2s - 2hs - 214pp 
 
-5fc - 5cs - 2hs - 236d - 2s - 214kp - 5cs - 2s - 2hs - 214pp 
+(필드)5fs - 5hs - 236k - 6RCC - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+
+(필드)5fc - 5cs - 2hs - 236d - 2s - 214kp - 5cs - 2s - 2hs - 214pp 
 
 # 2S
 2s - 2hs - 236p - 6RCC - 2s - 214kp - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
