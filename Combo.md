@@ -66,6 +66,14 @@
 
 (Burst Punish) 5cs - 214pp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
+(필드)5cs - 6hs - 5cs - 2s - 214kp - 5cs - 5fs - 5hs - 236k
+
+(구석)5cs - 6hs - 5cs - 2hs - 214pp - 5cs - 5fs - 5hs - 236k
+
+(Ino 필드)5cs UV - 66 - 2s - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+
+(Ino 구석)5cs UV - 6hs - 5cs - 5D - 5cs - 2s - 2hs - 214pp
+
 # 5fS
 5fs - 5hs - 236k - 6RCC - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
