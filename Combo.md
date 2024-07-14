@@ -7,6 +7,8 @@
 
 (필드)2p - 2p - 236p - 6RC - 5D - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
 
+(자신구석) 2p - 2p - 6RC - 2hs - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
+
 (구석)2p - 2p - 236p - 6RCc - 5cs - 5fs - 5cs - 6hs - 214pp
 
 (무관)2p CH - 2k - 2d - 236p - 6RC - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
