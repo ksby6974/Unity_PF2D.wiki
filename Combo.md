@@ -141,7 +141,7 @@ brcc 2d CH - 5cs - 2d - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 jhs - 5cs - 6hs - 214pp - 6RC - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 # 236p 
-(필드)236p - 6RC - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+(필드)236p - 6RC - 2hs - 214pp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 (필드)236p CH - 6RC - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
