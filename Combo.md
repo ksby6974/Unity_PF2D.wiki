@@ -182,7 +182,9 @@ jhs - 5cs - 6hs - 214pp - 6RC - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 (필드)214ps CH (close) - 5cs(66) - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
-(구석)214ps CH (close) - 669js2hit - jhs - 2k - 5cs - 2s - 2hs - 214pp - 5cs - 5fs - 5hs - 236k
+(구석)214ps CH (close) - 65cs(66) - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
+
+(구석)214ps CH (far) - 669js2hit - jhs - 2k - 5cs - 2s - 2hs - 214pp - 5cs - 5fs - 5hs - 236k
 
 # 214~hs
 214phs - 6RC - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
