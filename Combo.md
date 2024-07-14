@@ -101,6 +101,8 @@
 
 6hs CH - 66 - 5cs - 9jk - 6js1hit - jhs - 5cs - 6hs - 214pp
 
+6hs CH - 66 - 5cs - 214pp - 6RCC - 214p - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+
 (구석)6hs CH - 66 - 5cs - 5D - 5cs - 2s - 2hs - 214kp
 
 # 5d
