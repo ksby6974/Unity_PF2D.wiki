@@ -92,6 +92,12 @@
 2s - 2hs - 214pp - 6RCC - 214p - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 # 5HS
+(필드) 5hs - 236k - 6RC - 66 - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+
+(구석) 5hs - 236k - 6RCC - 5k - 9js3hit - jd - 5cs - 2s - 2hs - 214pp - 5cs - 5fs - 5hs - 236k
+
+(구석) 5hs CH (sideswitch) - 214p - 2hs - 214pp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+
 (필드) 5hs CH (sideswitch) - 214p - 2hs - 214pp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 (필드) 5hs CH (close) - 66 - 5cs - 5D - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
