@@ -82,14 +82,18 @@
 # 5fS
 (무관)5fc - 2hs - 236p - 2s - 214kp - 5cs - 2s - 2hs - 214pp 
 
+(필드)5fs - 236k - 6RC - 66 - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+
 (필드)5fs - 5hs - 236k - 6RCC - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 (필드)5fc - 5cs - 2hs - 236d - 2s - 214kp - 5cs - 2s - 2hs - 214pp 
 
 # 2S
-2s - 2hs - 236p - 6RCC - 2s - 214kp - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+(필드) 2s - 236k - 6RC - 66 - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
-2s - 2hs - 214pp - 6RCC - 214p - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+(무관) 2s - 2hs - 236p - 6RCC - 2s - 214kp - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+
+(무관, 카운터 시 2번째 5cs에 딜레이 필요) 2s - 2hs - 214pp - 6RCC - 214p - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 # 5HS
 (필드) 5hs - 236k - 6RC - 66 - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
@@ -118,13 +122,17 @@
 2hs CH - 214p - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
 # 6HS
-6hs - 214pp - 6RCC - 214p - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+(필드) 6hs - 214pp - 6RCC - 214p - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
-6hs CH - 236p - 5cs - 6hs - 214pp
+(필드) 6hs - 236k - 6RC - 66 - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
-6hs CH - 66 - 5cs - 9jk - 6js1hit - jhs - 5cs - 6hs - 214pp
+(무관) 6hs CH - 236p - 5cs - 6hs - 214pp
 
-6hs CH - 66 - 5cs - 214pp - 6RCC - 214p - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+(구석) 6hs CH - 66 - 5cs - 9jk - 6js1hit - jhs - 5cs - 6hs - 214pp
+
+(필드) 6hs CH - 66 - 5cs - dc 214pp - 5cs - 2hs - 214pp - 5cs - 5fs - 5hs - 236k
+
+(필드) 6hs CH - 66 - 5cs - 214pp - 6RCC - 214p - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 (구석)6hs CH - 66 - 5cs - 5D - 5cs - 2s - 2hs - 214kp
 
