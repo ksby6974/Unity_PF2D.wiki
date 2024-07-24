@@ -130,6 +130,8 @@
 
 (구석) 6hs CH - 66 - 5cs - 9jk - 6js1hit - jhs - 5cs - 6hs - 214pp
 
+(필드) 6hs CH - 66 - 5cs - 5hs - 236d - 2s - 214kp - 5cs - 2s - 2hs - 214pp
+
 (필드) 6hs CH - 66 - 5cs - dc 214pp - 5cs - 2hs - 214pp - 5cs - 5fs - 5hs - 236k
 
 (필드) 6hs CH - 66 - 5cs - 214pp - 6RCC - 214p - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
