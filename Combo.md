@@ -102,7 +102,7 @@
 
 (필드) 5hs CH (sideswitch) - 214p - 2hs - 214pp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
-(필드) 5hs CH - 66 - 2s - delay - 5hs - 236d - 2s - 214kp - 5cs - 2s - 2hs - 214pp
+(필드) 5hs CH - 66 - 5cs - delay - 5hs - 236d - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
 (필드) 5hs CH (close) - 66 - 5cs - 5D - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
