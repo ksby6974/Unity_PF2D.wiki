@@ -1,6 +1,7 @@
 # 5P
 5p(air) - 5k - 6hs - 214pp - 6RC - 5D - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
 
+5p(air) - 5hs - 236d - 2s - 214kp - 5s - 6hs - 236k
 
 # 2P
 (자신구석) 2p - 2p - 236p - 6RC - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
