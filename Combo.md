@@ -107,7 +107,11 @@
 (구석) 5hs CH - 214p - 5cs - 5D - 2s - 2hs - 214pp - 5cs - 5fs - 5hs - 236k
 
 # 2HS
-2hs - 214pp - 6RCC - 214p - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+(필드) 2hs - 214pp - 6RCC - 214p - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+
+(필드) 2hs - 236k - 8RCC - js3hit - jd - 2s - 2hs - 214kp
+
+(구석) 2hs - 236k - 8RCC - jk - dash jkjd - 5cs - 2s - 2hs - 214kp
 
 2hs - 236d - 5cs - 214pp - 2s - 2hs - 214kp
 
