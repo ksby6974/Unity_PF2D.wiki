@@ -100,13 +100,13 @@
 
 (구석) 5hs - 236k - 6RCC - 5k - 9js3hit - jd - 5cs - 2s - 2hs - 214pp - 5cs - 5fs - 5hs - 236k
 
-(구석) 5hs CH (sideswitch) - 214p - 2hs - 214pp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
-
 (필드) 5hs CH (sideswitch) - 214p - 2hs - 214pp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+
+(필드) 5hs CH - 66 - 2s - delay - 5hs - 236d - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
 (필드) 5hs CH (close) - 66 - 5cs - 5D - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
-(필드) 5hs CH (far) - 214p - 2s - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+(필드, 구석) 5hs CH (far) - 214p - delay 2s - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 (구석) 5hs CH - 214p - 5cs - 5D - 2s - 2hs - 214pp - 5cs - 5fs - 5hs - 236k
 
