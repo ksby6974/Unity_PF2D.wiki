@@ -34,6 +34,8 @@
 # 5K
 (필드)5k - 2d - 236p - 6RCC - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
+(필드)5k - 2d - 236p - 2RCC - 2s - 214kp - 5cs - 2s - 2hs - 214pp
+
 5k - 2d - 236k - 6RCC - 2s - delay 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 5k - 236k - 6RC - 66 - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
@@ -43,7 +45,9 @@
 5k UV - 6BCC - 2d - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
 # 2K
-2k - 2d - 236p - 6RCC - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
+(필드)2k - 2d - 236p - 6RCC - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
+
+(구석)2k - 2d - 236p - 6RCC - 5cs - 236k - 5cs - 2s - 2hs - 214kp
 
 2k - 2d - 236k - 6RC - 214k - 5cs - 2s - 214kp - 5cs - 5fs - 5hs - 236k
 
