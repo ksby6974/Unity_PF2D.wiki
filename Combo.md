@@ -1,7 +1,15 @@
 # 5P
-5p(air) - 5k - 6hs - 214pp - 6RC - 5D - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
+(자신구석) 5p - 5fs - 6RCC - 5cs - 2s - 2hs - 214pp
 
-5p(air) - 5hs - 236d - 2s - 214kp - 5s - 6hs - 236k
+(자신구석) 5p - 5hs - 6RCC - 5cs - 2s - 2hs - 214p
+
+(자신구석) 5p(air CH) - 5hs - 236d - 2s - 214kp - 5s - 6hs - 236k
+
+(필드) 5p(air) - 5k - 6hs - 214pp - 6RC - 5D - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
+
+(필드) 5p(air) - 5k - 6hs - 214pp - 6RCC - 2s - 5hs - 236k
+
+(구석) 5p(air) - 5s - 6hs - 6RCC - 5cs - 2s - 2hs - 214pp - 5cs - 5fs - 5hs - 236k 
 
 # 2P
 (자신구석) 2p - 2p - 236p - 6RC - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
