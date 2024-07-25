@@ -237,9 +237,13 @@ jhs - 5cs - 6hs - 214pp - 6RC - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 # 214~s
 (필드)214ps - 6RCC - 5cs - 6hs - 214pp
 
+(필드)214ps- 6RCC - 5hs - 236d - 2s - 214kp - 5cs - 2s - 2hs - 214pp
+
 (구석)214ps - 6RCC - 5cs - 9js3hit - jd - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
-(필드)214ps CH (close) - 5cs(66) - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+(필드)214ps CH (close) - 669js2hit - jhs - 5cs - 2s - 2hs - 214kp
+
+(필드)214ks CH (close) - 5cs(66) - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 (구석)214ps CH (close) - 65cs(66) - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
