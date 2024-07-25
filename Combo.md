@@ -224,9 +224,11 @@ jhs - 5cs - 6hs - 214pp - 6RC - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 (구석)214~k - 6RCC - 5cs - 9js1hit - jhs - 5cs - 2s - 2hs - 214pp - 5cs - 5fs - 5hs - 236k 
 
-(필드)214~k CH - 5cs - 9jk - 6Js3hit - jd - 5k - 236k
+(필드)214~k CH - 5cs - 214p dealy p - 5cs delay - 2s - 2hs - 214pp
 
-(필드)214~k CH - 5hs - 236d - 2s - 214kp - 5cs - 2s - 2hs - 214pp
+(구석)214~k CH - 5cs - 9jk - 6jkjd - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
+
+(무관)214~k CH - 5hs - 236d - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
 (필드)214pk CH - 214pk CH - 5cs - 9jk - 6jk - jd - 5cs - 6hs - 632146s
 
