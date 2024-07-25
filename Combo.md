@@ -132,7 +132,7 @@
 
 (구석) 6hs CH - 66 - 5cs - 9jk - 6js1hit - jhs - 5cs - 6hs - 214pp
 
-(구석) 6hs CH - 66 - 5cs - 5D - 5cs - 2s - 2hs - 214kp
+(구석) 6hs CH - 214p - 5k - 2s - 2hs - 214pp - 2hs - 5cs - 5fs - 5hs - 236k
 
 (필드) 6hs CH - 66 - 5cs - 5hs - 236d - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
@@ -183,6 +183,12 @@ jhs - 5cs - 6hs - 214pp - 6RC - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 (구석)236p CH - 6RC - 2s - 214kp - 5cs - 2hs - 214pp - 5cs - 5fs - 5hs - 236k
 
+(필드)BSU kara236p UV - 5cs - 6hs - 214pp
+
+(중앙)BSU kara236p UV - 5cs 6bcc - 5cs - 5D - 2s - 214kp - 5cs - 2s - 2hs - 214pp
+
+(구석)BSU kara236p UV - 5cs - 5D - 5cs - 2s - 214kp
+
 # 236k
 236k - 6RC - 66 - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
@@ -193,6 +199,8 @@ jhs - 5cs - 6hs - 214pp - 6RC - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 (필드)236k CH - 5k - 236d - 5k - 214pp
 
 (구석)236k CH - 5cs - 9js2hit - jhs - 2k - 5cs - 2s - 2hs - 214kp
+
+(구석)236k CH - 5cs - 2s - 214k delay p - 5cs - delay - 2s - 2hs - 214pp 
 
 # 214~p
 214pp - 6RC - 2s - 214kp - 5cs - 2s - 2hs - 214pp
