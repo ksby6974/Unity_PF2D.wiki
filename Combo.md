@@ -24,7 +24,7 @@
 
 (구석)2p - 2p - 236p - 6RC - 5cs - 2s - 2hs - 214kp
 
-(무관)2p CH - 2k - 2d - 236p - 6RC - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
+(무관, 일부 캐릭터는 거리가 멀면 첫 파벙이 뒤로 맞지 않음)2p CH - 2k - 2d - 236p - 6RC - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
 # 6P
 (필드)6p - 6RCC - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
