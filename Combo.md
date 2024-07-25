@@ -220,6 +220,8 @@ jhs - 5cs - 6hs - 214pp - 6RC - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 # 214~k
 (필드)214~k - 6RCC - 5cs - delay - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
 
+(필드)214~k - 6RCC - 5cs - delay - 2s - 214kp - 5cs - 2s - 2hs - 214pp
+
 (필드)214~k - 6RCC - 5cs - 9jk - 66jk - jd - 2s - 2hs - 214kp
 
 (구석)214~k - 6RCC - 5cs - 9js1hit - jhs - 5cs - 2s - 2hs - 214pp - 5cs - 5fs - 5hs - 236k 
