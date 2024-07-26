@@ -20,7 +20,7 @@
 
 (구석)2p - 2p - 236p - 6RCc - 5cs - 5fs - 5cs - 2s - 5hs - 236k
 
-(구석)2p - 2p - 236p - 6RCc - 5D - 5cs - 2s - 2hs - 214kp
+(구석, 뚱캐는 맞지 않음)2p - 2p - 236p - 6RCc - 5D - 5cs - 2s - 2hs - 214kp
 
 (구석)2p - 2p - 236p - 6RC - 5cs - 2s - 2hs - 214kp
 
@@ -40,7 +40,7 @@
 
 5k - 2d - 236k - 6RCC - 2s - delay 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
-5k - 236k - 6RC - 66 - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+(필드, 뚱캐는 맞지 않음)5k - 236k - 6RC - 66 - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 5k - 6BCC - 2d - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
@@ -51,7 +51,7 @@
 
 (구석)2k - 2d - 236p - 6RCC - 5cs - 236k - 5cs - 2s - 2hs - 214kp
 
-2k - 2d - 236k - 6RC - 214k - 5cs - 2s - 214kp - 5cs - 5fs - 5hs - 236k
+(무관)2k - 2d - 236k - 6RC - 214k - 5cs - 2s - 214kp - 5cs - 5fs - 5hs - 236k
 
 (무관)2k CH - 2k - 2d - 236p - 6RC - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
@@ -59,7 +59,7 @@
 6k - 2k - 2d - 236p - 6RCC - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
 # 5cS
-5cs - 5fs - 5cs - 6hs - 214pp - 6RCC - 214p - 5cs - 2s - 2hs - 214pp
+(뚱캐는 맞지 않음)5cs - 5fs - 5cs - 6hs - 214pp - 6RCC - 214p - 5cs - 2s - 2hs - 214pp
 
 5cs - 5fs - 5cs - 2hs - 236d - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
@@ -73,32 +73,34 @@
 
 5cs - 5d - 2RCC - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
 
-5cs - 6hs - 214pp - 6RCC - 214p - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+(뚱캐는 맞지 않음)5cs - 6hs - 214pp - 6RCC - 214p - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+
+66bcc 5cs - 5D - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
 
 5cs CH - 5D - 5cs - 214pp - 5cs - 2s - 2hs - 214pp
 
 5cs UV - 6hs - 5cs - 5fs - 5hs - 236k
 
-(Burst Punish) 5cs - 214pp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+(버캐, 뚱캐는 맞지 않음) 5cs - 214pp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 # 5fS
-(무관)5fc - 2hs - 236p - 2s - 214kp - 5cs - 2s - 2hs - 214pp 
+(무관)5fs - 2hs - 236p - 2s - 214kp - 5cs - 2s - 2hs - 214pp 
 
 (필드)5fs - 236k - 6RC - 66 - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
-(필드)5fs - 5hs - 236k - 6RCC - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+(필드, 뚱캐는 맞지 않음))5fs - 5hs - 236k - 6RCC - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
-(필드)5fc - 5cs - 2hs - 236d - 2s - 214kp - 5cs - 2s - 2hs - 214pp 
+(필드)5fs - 5cs - 2hs - 236d - 2s - 214kp - 5cs - 2s - 2hs - 214pp 
 
 # 2S
-(필드) 2s - 236k - 6RC - 66 - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+(필드, 뚱캐는 맞지 않음) 2s - 236k - 6RC - 66 - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 (무관) 2s - 2hs - 236p - 6RCC - 2s - 214kp - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 (무관, 카운터 시 2번째 5cs에 딜레이 필요) 2s - 2hs - 214pp - 6RCC - 214p - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 # 5HS
-(필드) 5hs - 236k - 6RC - 66 - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+(필드, 뚱캐는 맞지 않음) 5hs - 236k - 6RC - 66 - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 (구석) 5hs - 236k - 6RCC - 5k - 9js3hit - jd - 5cs - 2s - 2hs - 214pp - 5cs - 5fs - 5hs - 236k
 
@@ -119,14 +121,14 @@
 
 (구석) 2hs - 236k - 8RCC - jk - dash jkjd - 5cs - 2s - 2hs - 214kp
 
-2hs - 236d - 5cs - 214pp - 2s - 2hs - 214kp
+(필드) 2hs - 236d - 5cs - 214pp - 2s - 2hs - 214kp
 
-2hs CH - 214p - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
+(무관) 2hs CH - 214p - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
 # 6HS
-(필드) 6hs - 214pp - 6RCC - 214p - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+(필드, 뚱캐는 맞지 않음) 6hs - 214pp - 6RCC - 214p - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
-(필드) 6hs - 236k - 6RC - 66 - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+(필드, 뚱캐는 맞지 않음) 6hs - 236k - 6RC - 66 - 214kp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 (무관) 6hs CH - 236p - 5cs - 6hs - 214pp
 
@@ -154,8 +156,6 @@
 
 2d CH (far) - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
-brcc 2d CH - 5cs - 2d - 2s - 214kp - 5cs - 2s - 2hs - 214pp
-
 # 6d
 6d1hit - 6RCC - 5D - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
@@ -168,13 +168,17 @@ brcc 2d CH - 5cs - 2d - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
 (구석)236d - 214ps - 6RCC - 5cs - 2hs - 214pp - 5cs - 5fs - 5hs - 236k
 
+# JKJD
+
+jkjd - 5cs - 236k - 66 - 214kp - 5cs - 6hs - 236k
+
 # JHS
 jhs - 5cs - 6hs - 214pp - 6RC - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 # 236p 
-(필드)236p - 6RC - 2hs - 214pp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+(필드, 뚱캐는 맞지 않음)236p - 6RC - 2hs - 214pp - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
-(필드)236p CH - 6RC - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+(필드, 뚱캐는 맞지 않음)236p CH - 6RC - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 236p CH - 5p - 6hs - 214pp
 (예외 : 메이, 잭오, 테스타, 브리짓, 신)
@@ -228,7 +232,7 @@ jhs - 5cs - 6hs - 214pp - 6RC - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 (필드)214~k CH - 5cs - 214p dealy p - 5cs delay - 2s - 2hs - 214pp
 
-(구석)214~k CH - 5cs - 9jk - 6jkjd - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
+(구석, 214pk일 경우 뚱캐는 맞지 않음)214~k CH - 5cs - 9jk - 6jkjd - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
 (무관)214~k CH - 5hs - 236d - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
@@ -239,7 +243,7 @@ jhs - 5cs - 6hs - 214pp - 6RC - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 (필드)214ps- 6RCC - 5hs - 236d - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
-(구석)214ps - 6RCC - 5cs - 9js3hit - jd - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
+(구석, 뚱캐는 맞지 않음)214ps - 6RCC - 5cs - 9js3hit - jd - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 (필드)214ps CH (close) - 669js2hit - jhs - 5cs - 2s - 2hs - 214kp
 
@@ -256,7 +260,7 @@ jhs - 5cs - 6hs - 214pp - 6RC - 5cs - 2s - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
 (필드)214phs CH(정) - 5cs - 66 - 5cs - 2hs - 214pp - 5cs - 2s - 2hs - 214pp
 
-(필드)214phs CH(역) - 5cs - 5D - 5k - 214pp - 5cs - 2s - 2hs - 214pp
+(필드, 뚱캐는 맞지 않음)214phs CH(역) - 5cs - 5D - 5k - 214pp - 5cs - 2s - 2hs - 214pp
 
 (구석)214phs CH - 2hs - 236k - 5cs - 2s - 214kp - 5cs - 2s - 2hs - 214pp
 
